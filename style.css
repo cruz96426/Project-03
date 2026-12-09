@@ -1,0 +1,41 @@
+/* Typography */
+h1 {
+  font-family: system-ui;
+  font-size: 36px;
+  color: #010311;
+}
+
+p {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  color: #020508;
+}
+
+/* Color */
+body {
+  background-color: #c5c0ba;
+}
+
+/* Box Model */
+body {
+  margin: 0;
+  padding: 24px;
+}
+
+h1 {
+  margin-bottom: 10%;
+  border-bottom: 1rem solid #fa6600
+  padding-bottom: 0;
+}
+
+p {
+  margin-bottom: 5%;
+  border-top: 1rem solid #fa6600;
+  padding-bottom: 0;
+}
+
+Ul {
+  margin: 16px 0;
+  padding: 25px;
+  border: 4px solid #fa6600;
+}
